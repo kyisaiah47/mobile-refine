@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Copyright 2026 Compound Labs. All rights reserved.
+// Copyright 2026 Isaiah Kim. All rights reserved.
 import { chromium } from 'playwright';
 import { readFile, mkdir, writeFile } from 'node:fs/promises';
 import { resolve, join } from 'node:path';

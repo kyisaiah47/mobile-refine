@@ -4,7 +4,7 @@
   "version": "0.1.2",
   "description": "Responsive layout refinement with desktop-to-mobile structure checks and a portable browser audit.",
   "author": {
-    "name": "Compound Labs",
+    "name": "Isaiah Kim",
     "url": "https://github.com/kyisaiah47"
   },
   "homepage": "https://github.com/kyisaiah47/mobile-refine",
@@ -17,7 +17,7 @@
         "displayName": "Mobile Refine",
         "shortDescription": "Audit responsive layout and UX",
         "longDescription": "Responsive layout refinement with desktop-to-mobile structure checks and a portable browser audit. Supports Codex and Claude Code. See the repository for setup requirements, tested behavior, and limitations.",
-        "developerName": "Compound Labs",
+        "developerName": "Isaiah Kim",
         "category": "Developer Tools",
         "websiteURL": "https://github.com/kyisaiah47/mobile-refine",
         "supportURL": "https://github.com/kyisaiah47/mobile-refine/issues",
